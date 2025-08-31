@@ -1,5 +1,6 @@
 include(
     "concept:annalyns-infiltration",
+    "concept:cars-assemble",
     "concept:guessing-game",
     "concept:johannes-juice-maker",
     "concept:log-levels",

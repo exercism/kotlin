@@ -57,6 +57,18 @@
         "status": "wip"
       },
       {
+        "slug": "cars-assemble",
+        "name": "cars-assemble",
+        "uuid": "9a67e10e-c331-4474-af3a-9cea17aa3f87",
+        "concepts": [
+          "numbers"
+        ],
+        "prerequisites": [
+          "basics"
+        ],
+        "status": "wip"
+      },
+      {
         "slug": "johannes-juice-maker",
         "name": "Johannes Juice Maker",
         "uuid": "69b0d275-acee-4522-a348-32368bcd70b4",
@@ -115,7 +127,7 @@
         "prerequisites": [
           "numbers"
         ],
-        "status":"wip"
+        "status": "wip"
       },
       {
         "slug": "tim-from-marketing",
