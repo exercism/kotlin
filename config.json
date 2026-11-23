@@ -57,6 +57,14 @@
         "status": "wip"
       },
       {
+        "slug": "messages-after-collapse",
+        "name": "messages-after-collapse",
+        "uuid": "06183285-11e6-4f6a-b2a2-f33964996ddd",
+        "concepts": ["lists"],
+        "prerequisites": ["basics"],
+        "status": "wip"
+      },
+      {
         "slug": "johannes-juice-maker",
         "name": "johannes-juice-maker",
         "uuid": "69b0d275-acee-4522-a348-32368bcd70b4",
@@ -1473,6 +1481,11 @@
       "uuid": "168827c0-4867-449a-ad22-611c87314c48",
       "slug": "conditionals",
       "name": "Conditionals"
+    },
+    {
+      "uuid": "383169c9-20b0-4038-b88d-417e53a9481e",
+      "slug": "lists",
+      "name": "Lists"
     },
     {
       "uuid": "660e1acd-3072-4bbc-ae44-bbc204da5eab",
