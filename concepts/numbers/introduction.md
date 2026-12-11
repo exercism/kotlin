@@ -19,7 +19,7 @@ val threeBillion = 3_000_000_000 // Long, with optional underscores for clarity
 val oneLong = 1L // Long
 val oneByte: Byte = 1
 val oneDouble = 1.0 // defaults to Double
-val oneFloat = 1.0f //Float
+val oneFloat = 1.0f // Float
 val lightSpeed = 3.0e8 // scientific notation (units of m/s)
 ```
 
