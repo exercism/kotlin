@@ -1502,6 +1502,11 @@
       "name": "Nullability"
     },
     {
+      "uuid": "0501f1e3-8443-4386-9107-4c28cb10469f",
+      "slug": "numbers",
+      "name": "Numbers"
+    },
+    {
       "uuid": "157bbe3b-e4f5-41f7-8e0e-e2f57d526617",
       "slug": "strings",
       "name": "Strings"
