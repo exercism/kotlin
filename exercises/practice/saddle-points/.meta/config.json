@@ -19,7 +19,8 @@
       "src/test/kotlin/MatrixTest.kt"
     ],
     "example": [
-      ".meta/src/reference/kotlin/Matrix.kt"
+      ".meta/src/reference/kotlin/Matrix.kt",
+      ".meta/src/reference/kotlin/MatrixCoordinate.kt"
     ]
   },
   "blurb": "Detect saddle points in a matrix.",

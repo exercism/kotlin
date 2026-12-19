@@ -14,7 +14,8 @@
       "src/test/kotlin/ZebraPuzzleTest.kt"
     ],
     "example": [
-      ".meta/src/reference/kotlin/ZebraPuzzle.kt"
+      ".meta/src/reference/kotlin/ZebraPuzzle.kt",
+      ".meta/src/reference/kotlin/HeapsPermutation.kt"
     ]
   },
   "blurb": "Solve the zebra puzzle.",

@@ -10,7 +10,8 @@
       "src/test/kotlin/BowlingGameTest.kt"
     ],
     "example": [
-      ".meta/src/reference/kotlin/BowlingGame.kt"
+      ".meta/src/reference/kotlin/BowlingGame.kt",
+      ".meta/src/reference/kotlin/Frame.kt"
     ]
   },
   "blurb": "Score a bowling game.",
