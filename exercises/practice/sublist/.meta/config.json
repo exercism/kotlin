@@ -20,7 +20,8 @@
       "src/test/kotlin/SublistTest.kt"
     ],
     "example": [
-      ".meta/src/reference/kotlin/Sublist.kt"
+      ".meta/src/reference/kotlin/Sublist.kt",
+      ".meta/src/reference/kotlin/Relationship.kt"
     ]
   },
   "blurb": "Determine if a list is a sublist of another list."
